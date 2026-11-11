@@ -4,6 +4,31 @@ All notable changes to **FANZi IO-nity** are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [4.5.0] - 2026-11-11
+
+### Fixed
+- An AIO pump could be picked as the CPU fan ("any pump" / fastest-spinning channel) and driven by AI Auto-Fan, profiles
+  and the dashboard slider. Pumps are now classified (whole-word name, USB cooler, RPM signature, user role), read-only by
+  default, handed back to the BIOS / device curve and clamped to 60 %..cap when unlocked.
+- RGB RAM froze on PCs running a vendor lighting app: OpenRGB scanned and wrote the motherboard SMBus next to it. With an
+  SMBus owner running, OpenRGB now starts with its SMBus RAM / board detectors off and FANZi writes nothing to that bus.
+- System fan speed was missing from the dashboard and HUD.
+
+### Added
+- Fans: role picker per channel, System fans group, Apply all, All to Auto, lock reason + Unlock, Pump protection card.
+- RGB: RAM / onboard lighting owner (Automatic / vendor app / FANZi); zone segments (1-8, five patterns, reverse, per-zone
+  brightness, speed, second colour, Copy to all, Reset); Apply / Revert mode; Simple view; Auto switch.
+- AEDi lighting: scene hysteresis and dwell, 1.5 s cross-fade, 45-minute night-dimming ramp.
+- WISP (Aura Wisp) as an additional Ionity application: Tools -> Ionity apps card with install detection (NSIS, registry,
+  portable via Locate WISP.exe...), version, running state, Launch / Close, Get WISP link (ionity.digital/#wisp).
+- Unseen WISP monitor: 10 s background check (no UI) that logs WISP start/stop/crash; optional Keep WISP running relaunch
+  with 45 s back-off (%APPDATA%\FANZI\wisp-keep.flag, wisp-path.txt).
+
+### Changed
+- FANZi never stops another RGB app on its own; the banner offers it as an explicit choice.
+- Vendor shells (Armoury Crate, MSI Center, Gigabyte Control Center) alone no longer count as owners of RAM lighting.
+- Pairs with WISP 1.3.1, whose Case RGB page now auto-connects to the OpenRGB server FANZi runs (no connection form).
+
 ## [4.4.0] - 2026-10-21
 
 ### Added
