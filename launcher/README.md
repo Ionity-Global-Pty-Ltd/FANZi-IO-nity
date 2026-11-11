@@ -70,5 +70,5 @@ Logs older than 30 days are pruned automatically.
 
 ## License
 
-Distributed under the same [proprietary license](../LICENSE) as the rest of this
-repository. © Ionity Global (Pty) Ltd.
+Distributed under the same [MIT License](../LICENSE) as the rest of this
+repository. © Antwerp Designs | Ionity Global (Pty) Ltd.

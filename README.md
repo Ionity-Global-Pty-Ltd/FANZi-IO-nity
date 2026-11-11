@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="Version" src="https://img.shields.io/badge/version-4.5.0-blue" />
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6" />
-  <img alt="License" src="https://img.shields.io/badge/license-Proprietary-red" />
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-green" />
   <img alt="Status" src="https://img.shields.io/badge/status-active-brightgreen" />
 </p>
 
@@ -31,8 +31,9 @@ smart fan curve automation, RGB lighting sync, and full system health monitoring
 | **Version** | 4.5.0 |
 | **Platform** | Windows 10 / 11 (x64) · macOS 12+ (Apple silicon, Intel) · Linux (x64, arm64) |
 | **Publisher** | Ionity Global (Pty) Ltd |
-| **License** | Proprietary — All Rights Reserved |
-| **Copyright** | © 2018–2026 Ionity Global (Pty) Ltd. All Rights Reserved. |
+| **License** | [MIT](LICENSE) — open source |
+| **Source** | [AntwerpDesignsIonity/FANZi](https://github.com/AntwerpDesignsIonity/FANZi) |
+| **Copyright** | © 2018–2026 Antwerp Designs \| Ionity Global (Pty) Ltd |
 
 ## Features
 
@@ -123,10 +124,10 @@ FANZi-IO-nity/
 ├── .github/              # Issue templates & workflows (incl. wiki auto-sync)
 ├── assets/                # Branding assets (icons, images)
 ├── docs/                  # Additional project documentation
-├── launcher/              # Resilient launcher/updater companion tool (source-available)
+├── launcher/              # Resilient launcher/updater companion tool
 ├── wiki/                  # Source markdown for the GitHub Wiki (auto-synced on push)
 ├── CHANGELOG.md           # Version history
-├── LICENSE                # Proprietary license terms
+├── LICENSE                # MIT License
 └── README.md              # This file
 ```
 
@@ -144,5 +145,16 @@ For support, questions, or bug reports, please open an
 
 ## License
 
-Copyright © 2018–2026 **Ionity Global (Pty) Ltd**. All Rights Reserved.
-See [LICENSE](LICENSE) for full terms.
+FANZi IO-nity is open source under the **[MIT License](LICENSE)**. Copyright © 2018–2026 Antwerp Designs | **Ionity Global (Pty) Ltd**.
+Source code: **[AntwerpDesignsIonity/FANZi](https://github.com/AntwerpDesignsIonity/FANZi)**. The FANZi, IO-nity, Ionity and AEDi names and logos are marks of
+Ionity Global (Pty) Ltd; the MIT licence does not grant trademark rights.
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org)
+(applied for — releases are unsigned until the project is approved).
+
+- Committers, reviewers and approvers: [Johan Wilhelm van Antwerp](https://github.com/AntwerpDesignsIonity)
+- Signed binaries are built only by GitHub Actions from the [source repository](https://github.com/AntwerpDesignsIonity/FANZi); every signing request is approved by hand.
+- Privacy: this program will not transfer any information to other networked systems unless specifically requested by the user
+  or the person installing or operating it. Full policy: [CODE_SIGNING_POLICY.md](https://github.com/AntwerpDesignsIonity/FANZi/blob/Root-Main/docs/CODE_SIGNING_POLICY.md).

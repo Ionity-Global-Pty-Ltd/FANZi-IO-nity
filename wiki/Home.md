@@ -22,9 +22,9 @@ System Health Monitoring — powered by the AEDi (Antwerp Ecosystem Designs Ioni
 |---|---|
 | **Product** | FANZi IO-nity |
 | **Component** | Fanzi.FanControl |
-| **Current version** | 4.3.2 |
-| **Platform** | Windows 10 / 11 (x64) |
+| **Current version** | 4.5.0 |
+| **Platform** | Windows 10 / 11 (x64) · macOS 12+ · Linux (x64, arm64) |
 | **Publisher** | Ionity Global (Pty) Ltd |
-| **License** | Proprietary — All Rights Reserved |
+| **License** | MIT — open source |
 
 Download the latest build from the [Releases](https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/releases) page.

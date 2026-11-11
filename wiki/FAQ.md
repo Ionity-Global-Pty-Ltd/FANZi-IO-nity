@@ -1,12 +1,11 @@
 # FAQ
 
 **Q: Is FANZi IO-nity free to use?**
-A: FANZi IO-nity is proprietary software published by Ionity Global (Pty) Ltd. See the
-[LICENSE](https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/blob/main/LICENSE) for
-usage terms.
+A: Yes. FANZi IO-nity is free and open source under the
+[MIT License](https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/blob/main/LICENSE), published by Ionity Global (Pty) Ltd.
 
 **Q: Is the source code available?**
-A: No, FANZi IO-nity is closed-source. Only compiled releases are published.
+A: Yes: https://github.com/AntwerpDesignsIonity/FANZi (branch `Root-Main`). This repository carries the compiled releases.
 
 **Q: Why does Windows SmartScreen warn me when I run the installer?**
 A: This is common for independently published Windows applications that haven't yet

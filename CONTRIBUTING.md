@@ -1,10 +1,10 @@
 # Contributing
 
-**FANZi IO-nity** is proprietary, closed-source software owned by Ionity Global (Pty) Ltd.
-The source code is not publicly available, so we are not accepting external code
-contributions or pull requests to this repository at this time.
+**FANZi IO-nity** is open source under the [MIT License](LICENSE). The source code lives in
+[AntwerpDesignsIonity/FANZi](https://github.com/AntwerpDesignsIonity/FANZi); code contributions go there as pull requests against `Root-Main`
+(see its CONTRIBUTING.md). This repository carries the releases, the wiki and the launcher.
 
-## How you can still help
+## How you can help here
 
 - 🐛 **Report bugs** — open an [issue](../../issues/new/choose) with clear reproduction steps.
 - 💡 **Suggest features** — open a [feature request](../../issues/new/choose).
