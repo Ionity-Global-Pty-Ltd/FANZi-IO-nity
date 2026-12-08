@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-4.5.0-blue" />
+  <img alt="Version" src="https://img.shields.io/badge/version-4.7.0-blue" />
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6" />
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green" />
   <img alt="Status" src="https://img.shields.io/badge/status-active-brightgreen" />
@@ -28,7 +28,7 @@ smart fan curve automation, RGB lighting sync, and full system health monitoring
 |---|---|
 | **Product** | FANZi IO-nity |
 | **Component** | Fanzi.FanControl |
-| **Version** | 4.5.0 |
+| **Version** | 4.7.0 |
 | **Platform** | Windows 10 / 11 (x64) · macOS 12+ (Apple silicon, Intel) · Linux (x64, arm64) |
 | **Publisher** | Ionity Global (Pty) Ltd |
 | **License** | [MIT](LICENSE) — open source |
@@ -43,6 +43,20 @@ smart fan curve automation, RGB lighting sync, and full system health monitoring
 - 💻 **Web Control Dashboard** — state-of-the-art browser control panel for live telemetry, interactive canvas fan curve editing, and ARGB fan simulations
 - 📊 **System Health Monitoring** — live CPU, GPU, motherboard and storage telemetry
 - ⚙️ Powered by the **AEDi AI Engine** by Johan Wilhelm van Antwerp (Antwerp Designs — [www.ionity.today](https://www.ionity.today))
+
+### New in 4.7.0
+
+- **Pump guard.** A pump that stops (under 200 RPM for three polls after running), coolant at 50 °C, or flow under
+  20 L/h sets every controllable fan to 100 %, pauses AI Auto-Fan and Autopilot, and hands control back on recovery.
+- **Cooler inventory.** Lists AIOs and pump controllers and says which FANZi drives (NZXT Kraken, Aqua Computer, Razer,
+  MSI CoreLiquid) and which need the maker's app (Corsair, Lian Li, Thermaltake, DeepCool, ASUS ...).
+- **System monitor.** Drive, board and cooling temperatures in one list on the Sensors tab.
+- **RGB that shares.** An owner per device (FANZi / its own app / off), Windows Dynamic Lighting hand-over, optional
+  Windows lighting colour, lighting apps started again when FANZi exits, more apps recognised (Artemis, Aurora, JackNet,
+  Govee, Nanoleaf). New glass look.
+- **From 4.6.0:** AEDi Autopilot (Quiet / Balanced / Cool), far fewer false anomaly alerts, Game Mode and e-mail fixes.
+- **From 4.5.1:** Update now - in-place update, verified against `SHA256SUMS.txt`.
+- macOS packages for 4.7.0 are not built yet; macOS stays on 4.5.0 for now.
 
 ### New in 4.5.0
 
@@ -82,8 +96,8 @@ smart fan curve automation, RGB lighting sync, and full system health monitoring
 ## Installation
 
 1. Go to the [Releases](../../releases) page.
-2. Windows: download `FANZi-IO-nity-v4.5.0-Installer-win-x64.zip` (run `FANZI-Installer.exe` as Administrator - it upgrades an existing install in place) or the portable `.exe`.
-   macOS: `-macOS-arm64.dmg` (Apple silicon) / `-macOS-x64.dmg` (Intel) — right-click → Open the first time (not notarised yet).
+2. Windows: download `FANZi-IO-nity-v4.7.0-Installer-win-x64.zip` (run `FANZI-Installer.exe` as Administrator - it upgrades an existing install in place) or the portable `.exe`.
+   macOS (4.5.0 release): `-macOS-arm64.dmg` (Apple silicon) / `-macOS-x64.dmg` (Intel) — right-click → Open the first time (not notarised yet).
    Linux: `-x86_64.AppImage`, `-amd64.deb` / `-arm64.deb` or the `.tar.gz`.
 3. Verify against `SHA256SUMS.txt`.
 

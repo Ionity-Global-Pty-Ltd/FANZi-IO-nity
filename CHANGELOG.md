@@ -4,6 +4,47 @@ All notable changes to **FANZi IO-nity** are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [4.7.0] - 2026-12-08
+
+### Added
+- Pump guard: stopped pump (>= 500 RPM, then < 200 RPM for three polls), coolant warm 45 °C / hot 50 °C (2 °C hysteresis),
+  flow < 20 L/h after >= 40 L/h. Emergency sets controllable fans to 100 %, pauses AI Auto-Fan and Autopilot, restores on
+  recovery. Cooling loop tiles (coolant, pump, flow).
+- Cooler inventory (USB scan) with driven / board header / maker's app classification. FANZi never commands coolers it
+  has no driver for.
+- System monitor on the Sensors tab (storage, motherboard, cooling temperatures). Storage sensors enabled; memory SPD stays
+  off (shared SMBus with RAM lighting).
+- RGB owner per device (FANZi / its own app / off), saved per device; OpenRGB and MAXSUN Sync honour it on every write.
+- Windows Dynamic Lighting: read state, mark shared devices, hand to FANZi / give back; optional follow-Windows colour.
+- Take-over ledger: lighting services and apps closed by FANZi are restarted on exit (default on).
+- Take-over recognises Artemis RGB, Project Aurora, JackNet RGB Sync, Govee Desktop, Nanoleaf Desktop.
+
+### Changed
+- RGB tab: glass cards, owner-coloured device rings, owner chips, hover lift.
+
+### Known
+- Not verified on real AIO hardware; "follow the vendor app" colour is not possible (vendor apps do not expose colours).
+- No macOS packages in this release (build runners unavailable).
+
+## [4.6.0] - not released separately (in 4.7.0)
+
+### Added
+- AEDi Autopilot: one switch, Quiet / Balanced / Cool, drives CPU fan and system fans from combined CPU + GPU heat.
+- RGB Simple view for everyone; automatic take-over of lighting-only apps; minimisable AEDi side bar.
+
+### Fixed
+- False anomaly alerts, Zero-RPM curve forced 100 %, Game Mode stuck on, Game session clock, e-mail settings not saved
+  (password now DPAPI-protected), crash left fans at last duty, AEDi search opened wrong tabs.
+
+### Changed
+- Avalonia 11.3.23, CommunityToolkit.Mvvm 8.4.2.
+
+## [4.5.1] - not released separately (in 4.7.0)
+
+### Added
+- Update now: in-place update from the latest release, SHA-256 verified; automatic check switch.
+- MIT licence, third-party notices, code-signing policy (SignPath Foundation, applied for).
+
 ## [4.5.0] - 2026-11-11
 
 ### Fixed
